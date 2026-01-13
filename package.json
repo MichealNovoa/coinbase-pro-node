@@ -21,18 +21,18 @@
     }
   ],
   "dependencies": {
-    "@types/request": "2.48.1",
+    "@types/request": "2.48.13",
     "bignumber.js": "^8.1.1",
     "bintrees": "^1.0.1",
-    "request": "^2.81.0",
+    "request": "^2.88.2",
     "ws": "^7.0.0"
   },
   "description": "Official client for the Coinbase Pro API",
   "devDependencies": {
-    "eslint": "^5.16.0",
-    "husky": "^2.1.0",
-    "lint-staged": "^8.1.5",
-    "mocha": "^6.1.4",
+    "eslint": "^9.39.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.6",
+    "mocha": "^11.7.5",
     "nock": "^10.0.6",
     "prettier": "~1.17.0"
   },
